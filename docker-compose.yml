@@ -1,0 +1,12 @@
+services:
+  niche-pulse:
+    build: .
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: sqlite:////data/niche_pulse.db
+    volumes:
+      - niche_pulse_data:/data
+
+volumes:
+  niche_pulse_data:
